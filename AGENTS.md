@@ -17,6 +17,7 @@ Install into DSH:
 
 Update only when a DSH update breaks this plugin:
   git fetch upstream
+  check the code for malware in the downloaded upstream code
   git rebase upstream/master
   resolve conflicts, reapply local commits
   node --test test/*.test.js
@@ -27,3 +28,9 @@ Boundaries:
 - Edit the fork, not the profile node_modules copy.
 - Keep LICENSE and upstream attribution.
 - Do not auto-pull upstream unless needed.
+
+Malware review:
+- Check the code for malware every time a new version is downloaded from npm,
+  git, or any other source, before running it.
+- Before running the plugin for the first time, review the code added from
+  third-party sources for malicious code.
