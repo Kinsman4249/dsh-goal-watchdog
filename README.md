@@ -28,3 +28,17 @@ node --test test/*.test.js
 ```
 
 The test suite covers stopped-Goal resume, completion/armed/budget exclusions, paused and blocked states, fresh CAS revisions, unprotected sessions, disposal, and Settings/Remote registration.
+
+## Local fork
+
+This repo is the Kinsman4249 fork of `CilaWaller/dsh-goal-watchdog`.
+`origin` is the fork and `upstream` is the base repo. The fork is pinned at
+upstream commit `bb06b66`, package version 1.0.1. No local code changes yet.
+
+Install it as a local DSH bundle:
+
+```bash
+dsh plugin --profile <profile> add ~/github/dsh-goal-watchdog
+```
+
+Refresh only when a DSH update causes an incompatibility; see `AGENTS.md`.
