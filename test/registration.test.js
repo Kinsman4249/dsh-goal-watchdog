@@ -12,7 +12,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 
 test('manifest exports and files are complete', async () => {
   const manifest = JSON.parse(await readFile(path.join(root, 'package.json'), 'utf8'))
-  assert.equal(manifest.name, 'dsh-goal-watchdog')
+  assert.equal(manifest.name, '@Kinsman4249/dsh-goal-watchdog')
   assert.equal(manifest.dsh.bundle.patch, './cordis.patch.yml')
   for (const file of manifest.files) {
     if (file.includes('*')) continue
@@ -30,7 +30,7 @@ test('manifest exports and files are complete', async () => {
 })
 
 test('Typert manifest exposes list and setProtected in one namespace', () => {
-  assert.equal(TYPERT.package, 'dsh-goal-watchdog')
+  assert.equal(TYPERT.package, '@Kinsman4249/dsh-goal-watchdog')
   assert.deepEqual(TYPERT.invocations.map((entry) => entry.method), ['list', 'setProtected'])
   assert.ok(TYPERT.invocations.every((entry) => entry.namespace === 'goalWatchdog'))
 })
@@ -40,7 +40,7 @@ test('Client registers Settings section, icon, locale and one Remote mount', asy
   let definition
   const window = { __ModuleLoader__: { load(value) { definition = value } } }
   vm.runInNewContext(source, { window, console })
-  assert.equal(definition.id, 'dsh-goal-watchdog')
+  assert.equal(definition.id, '@Kinsman4249/dsh-goal-watchdog')
   const React = {
     createElement() {}, useCallback() {}, useEffect() {}, useMemo() {}, useState() {},
   }

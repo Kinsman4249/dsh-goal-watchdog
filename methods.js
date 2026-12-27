@@ -1,4 +1,4 @@
-export const PACKAGE = 'dsh-goal-watchdog'
+export const PACKAGE = '@Kinsman4249/dsh-goal-watchdog'
 export const SERVICE_KEY = 'goalWatchdog'
 export const NAMESPACE = 'goalWatchdog'
 export const TYPE_BASE = `${PACKAGE}/types`

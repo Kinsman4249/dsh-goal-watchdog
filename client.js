@@ -1,11 +1,11 @@
 window.__ModuleLoader__.load({
-  id: 'dsh-goal-watchdog',
+  id: '@Kinsman4249/dsh-goal-watchdog',
   factory(require) {
     const React = require('react')
     const h = React.createElement
     const { useCallback, useEffect, useMemo, useState } = React
-    const PKG = 'dsh-goal-watchdog'
-    const NS = 'dsh-goal-watchdog'
+    const PKG = '@Kinsman4249/dsh-goal-watchdog'
+    const NS = '@Kinsman4249/dsh-goal-watchdog'
 
     const zh = {
       nav: 'Goal 看门狗',

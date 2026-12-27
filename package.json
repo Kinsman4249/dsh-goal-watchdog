@@ -1,5 +1,5 @@
 {
-  "name": "dsh-goal-watchdog",
+  "name": "@Kinsman4249/dsh-goal-watchdog",
   "version": "1.0.1",
   "type": "module",
   "description": "DeepSeek Harness (DSH) plugin: per-session Goal Watchdog. Pick Goal-bearing sessions in Settings and the watchdog resumes an unfinished Goal when a protected session goes idle - with a fresh CAS revision, an armed check and the round budget respected. No polling, no prompt generation, no agent mutation tool.",
@@ -58,13 +58,14 @@
   "publishConfig": {
     "access": "public"
   },
+  "icon": "./icon.svg",
   "author": "CilaWaller",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/CilaWaller/dsh-goal-watchdog.git"
+    "url": "git+https://github.com/Kinsman4249/dsh-goal-watchdog.git"
   },
-  "homepage": "https://github.com/CilaWaller/dsh-goal-watchdog#readme",
+  "homepage": "https://github.com/Kinsman4249/dsh-goal-watchdog#readme",
   "bugs": {
-    "url": "https://github.com/CilaWaller/dsh-goal-watchdog/issues"
+    "url": "https://github.com/Kinsman4249/dsh-goal-watchdog/issues"
   }
 }

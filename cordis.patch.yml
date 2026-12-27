@@ -1,5 +1,5 @@
 - insert:
     - id: dsh-goal-watchdog
-      name: 'dsh-goal-watchdog'
+      name: '@Kinsman4249/dsh-goal-watchdog'
       config:
         protectedSessionIds: []

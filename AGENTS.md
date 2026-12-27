@@ -2,6 +2,7 @@
 
 dsh-goal-watchdog is a fork of CilaWaller/dsh-goal-watchdog. `origin` is the
 Kinsman4249 fork, `upstream` is CilaWaller/dsh-goal-watchdog.
+The local package name is `@Kinsman4249/dsh-goal-watchdog`.
 
 Pinned upstream: master, `bb06b6635683eab1cdefe629f00b07f5537e9c07`, package
 version 1.0.1. Local changes: the client remote lookup uses
