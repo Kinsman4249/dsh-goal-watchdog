@@ -1,5 +1,7 @@
 # Goal Watchdog
 
+Upstream source: [CilaWaller/dsh-goal-watchdog](https://github.com/CilaWaller/dsh-goal-watchdog).
+
 Goal Watchdog keeps Goal-bearing sessions moving. It adds a Settings section that lists sessions with Goals (live and cold summaries) and lets you turn protection on per session. The choice is saved in the active profile through `configEditor`.
 
 Why it's safe to leave on: it resumes with the latest Goal revision (CAS), never touches a completed, already-armed or budget-exhausted Goal, runs on Agent lifecycle events instead of polling, generates no prompts, and exposes no agent mutation tool.
