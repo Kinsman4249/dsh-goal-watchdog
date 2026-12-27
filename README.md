@@ -6,6 +6,14 @@ Why it's safe to leave on: it resumes with the latest Goal revision (CAS), never
 
 For a protected live Agent, an `agent/status` idle transition schedules one fresh `ctx.goals.resume(agent, { id, revision })` after 600 ms. The watchdog reads the latest Goal revision before resuming, so stale state doesn't overwrite a later pause, edit or complete.
 
+## Changes in this fork
+
+- Package renamed to `@Kinsman4249/dsh-goal-watchdog`; bundle row, client module id and package id, Typert package name, tests, metadata, and README references updated.
+- README rewritten English-only in direct practical voice.
+- Existing icon.svg wired through package.json icon metadata.
+- Local fork changes: client remote lookup uses `remote:goalWatchdog` for DSH 0.4's colon syntax; `engines.dsh` narrowed to `^0.4.0-rc.1`.
+- Release history and tags are in [CHANGELOG.md](CHANGELOG.md); legacy `linux-0.3` keeps old dot lookup for DSH 0.3.
+
 ## Behavior
 
 - Resumes: a protected session goes idle while the Goal is `active`, `paused` or `blocked`, not armed, and `roundsStarted < maxGoalRounds`.
