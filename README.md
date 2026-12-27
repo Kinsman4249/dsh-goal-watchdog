@@ -14,6 +14,15 @@ For a protected live Agent, an `agent/status` idle transition schedules one fres
 - Local fork changes: client remote lookup uses `remote:goalWatchdog` for DSH 0.4's colon syntax; `engines.dsh` narrowed to `^0.4.0-rc.1`.
 - Release history and tags are in [CHANGELOG.md](CHANGELOG.md); legacy `linux-0.3` keeps old dot lookup for DSH 0.3.
 
+## DSH compatibility
+
+Tested DeepSeek Harness versions and the release/branch to use for each:
+
+| DSH version | Release/branch to use | Verification notes |
+|---|---|---|
+| `0.4.0-rc.1` | `master`, release `v1.2.0` (package `1.0.1`) | 17 tests pass; active on desktop profile |
+| `0.3.0-rc.4` / `rc.5` | `linux-0.3` branch, package `1.0.1` (commit `77630dd`) | Legacy engines `>=0.2.2-rc.5` and old dot lookup for Linux web |
+
 ## Behavior
 
 - Resumes: a protected session goes idle while the Goal is `active`, `paused` or `blocked`, not armed, and `roundsStarted < maxGoalRounds`.
