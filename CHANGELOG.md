@@ -2,8 +2,6 @@
 
 ## [Unreleased]
 
-## [1.0.1-local.2] - 2026-12-27
-
 ### Changed
 
 - Migrated the client lookup from `hostCtx.get('remote.goalWatchdog')` to
