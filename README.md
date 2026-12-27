@@ -16,6 +16,10 @@ For a protected live Agent, an `agent/status` idle transition schedules one fres
 - Local fork changes: client remote lookup uses `remote:goalWatchdog` for DSH 0.4's colon syntax; `engines.dsh` narrowed to `^0.4.0-rc.1`.
 - Release history and tags are in [CHANGELOG.md](CHANGELOG.md); legacy `linux-0.3` keeps old dot lookup for DSH 0.3.
 
+## Pinning for cybersecurity
+
+This repo pins upstream fork [CilaWaller/dsh-goal-watchdog](https://github.com/CilaWaller/dsh-goal-watchdog) at commit `bb06b66` (package version `1.0.1`) for cybersecurity reasons. The automated tooling chain checks downloaded upstream code to prevent upstream attacks, and the local repo keeps the reviewed upstream version fixed. Local fork changes on top of the pinned upstream are listed under Changes in this fork.
+
 ## DSH compatibility
 
 Tested DeepSeek Harness versions and the release/branch to use for each:
