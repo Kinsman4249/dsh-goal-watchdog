@@ -40,7 +40,19 @@ Tested DeepSeek Harness versions and the release/branch to use for each:
 
 ## Install
 
-Install this directory through Plugins -> Add plugin, or use the DSH plugin manager bundle install. There are no package dependencies or install scripts.
+### Direct from GitHub (no clone needed)
+
+- DSH UI: Plugins -> Add plugin -> Git repository, paste `https://github.com/Kinsman4249/dsh-goal-watchdog.git`.
+- CLI: `dsh plugin --profile <profile> add git+https://github.com/Kinsman4249/dsh-goal-watchdog.git`.
+
+### From a local clone
+
+```bash
+git clone https://github.com/Kinsman4249/dsh-goal-watchdog.git <path-to-repo>
+dsh plugin --profile <profile> add <path-to-repo>
+```
+
+You can also install the local path through `plugin_manager` `install_bundle`. There are no package dependencies or install scripts.
 
 ## Development
 
@@ -61,7 +73,8 @@ The fork package name is `@Kinsman4249/dsh-goal-watchdog`; the upstream package 
 Install it as a local DSH bundle:
 
 ```bash
-dsh plugin --profile <profile> add ~/github/dsh-goal-watchdog
+git clone https://github.com/Kinsman4249/dsh-goal-watchdog.git <path-to-repo>
+dsh plugin --profile <profile> add <path-to-repo>
 ```
 
 Refresh only when a DSH update causes an incompatibility; see `AGENTS.md`.
