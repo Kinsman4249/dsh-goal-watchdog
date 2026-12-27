@@ -33,7 +33,9 @@ The test suite covers stopped-Goal resume, completion/armed/budget exclusions, p
 
 This repo is the Kinsman4249 fork of `CilaWaller/dsh-goal-watchdog`.
 `origin` is the fork and `upstream` is the base repo. The fork is pinned at
-upstream commit `bb06b66`, package version 1.0.1. No local code changes yet.
+upstream commit `bb06b66`, package version 1.0.1. Local changes: the client
+remote lookup uses `remote:goalWatchdog` for DSH 0.4's colon syntax, and
+`engines.dsh` is narrowed to `^0.4.0-rc.1`.
 
 Install it as a local DSH bundle:
 

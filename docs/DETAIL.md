@@ -10,7 +10,7 @@
 
 ## 重要行为
 
-- **暂停和阻塞也会恢复。** 这是“非完成即续跑”的看门狗策略；要真正停止一个受保护会话，请先在此页面关闭它的保护。
+- **Paused and blocked Goals also resume.** This is the watchdog's "resume unless complete" policy; to truly stop a protected session, disable its protection on this page first.
 - 已完成 Goal、已经 active + armed 的 Goal，以及 `roundsStarted >= maxGoalRounds` 的 Goal 不会触发 `resume`。
 - 为已完成或轮次耗尽的会话开启保护仍然有意义：该会话之后**新建**的 Goal 会自动纳入看门狗，直至你关闭保护。
 - 列表不会实时刷新。改动 Goal 或切换会话后，点一次「刷新列表」即可看到最新状态与轮次。
