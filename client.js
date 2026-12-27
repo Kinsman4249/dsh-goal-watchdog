@@ -124,7 +124,7 @@ window.__ModuleLoader__.load({
     let mountPromise = Promise.resolve()
 
     function api() {
-      const candidate = hostCtx?.get('remote.goalWatchdog')
+      const candidate = hostCtx?.get('remote:goalWatchdog')
       return candidate && typeof candidate.list === 'function' && typeof candidate.setProtected === 'function'
         ? candidate
         : undefined

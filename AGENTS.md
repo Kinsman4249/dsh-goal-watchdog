@@ -4,7 +4,8 @@ dsh-goal-watchdog is a fork of CilaWaller/dsh-goal-watchdog. `origin` is the
 Kinsman4249 fork, `upstream` is CilaWaller/dsh-goal-watchdog.
 
 Pinned upstream: master, `bb06b6635683eab1cdefe629f00b07f5537e9c07`, package
-version 1.0.1. Local changes: none yet.
+version 1.0.1. Local changes: the client remote lookup uses
+`remote:goalWatchdog` for DSH 0.4's associated-service colon syntax.
 
 Commands:
   node --check index.js
@@ -28,6 +29,8 @@ Boundaries:
 - Edit the fork, not the profile node_modules copy.
 - Keep LICENSE and upstream attribution.
 - Do not auto-pull upstream unless needed.
+- `engines.dsh` `>=0.2.2-rc.5` accepts 0.4.0-rc.1; the Host still provides
+  plain `goalWatchdog` with `typertRemote` namespace `goalWatchdog`.
 
 Malware review:
 - Check the code for malware every time a new version is downloaded from npm,
