@@ -2,6 +2,14 @@
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-27
+
+### Changed
+
+- Renamed the package to `@Kinsman4249/dsh-goal-watchdog`; updated the bundle row, client module id and package id, Typert package name, tests, package metadata, and README install and package references.
+- Rewrote README.md in English-only direct voice.
+- Wired the existing icon.svg into package.json icon metadata.
+
 ## [1.0.1] - 2026-12-27
 
 ### Changed
