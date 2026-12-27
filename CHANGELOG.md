@@ -11,8 +11,11 @@
   syntax. `ctx.remote.$mount(MOUNT)` property access stays dotted, and the
   Host still provides plain `goalWatchdog` with `typertRemote` namespace
   `goalWatchdog`.
-- Verified on DSH 0.4.0-rc.1: 17 tests pass; `engines.dsh` `>=0.2.2-rc.5`
-  already accepts the running version.
+- Verified on DSH 0.4.0-rc.1: 17 tests pass; current `main` `engines.dsh` is
+  narrowed to `^0.4.0-rc.1`.
+- Legacy branch `linux-0.3` at commit `77630dd` keeps package 1.0.1 with the
+  old dotted client lookup and `engines.dsh` `>=0.2.2-rc.5` for Linux web on
+  DSH 0.3.0-rc.4/rc.5.
 
 ## [1.0.1-local.1] - 2026-12-25
 

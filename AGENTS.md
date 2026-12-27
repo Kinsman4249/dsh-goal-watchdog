@@ -29,8 +29,11 @@ Boundaries:
 - Edit the fork, not the profile node_modules copy.
 - Keep LICENSE and upstream attribution.
 - Do not auto-pull upstream unless needed.
-- `engines.dsh` `>=0.2.2-rc.5` accepts 0.4.0-rc.1; the Host still provides
+- Current `main` declares `engines.dsh` `^0.4.0-rc.1`; the Host still provides
   plain `goalWatchdog` with `typertRemote` namespace `goalWatchdog`.
+- Legacy branch `linux-0.3` at commit `77630dd` keeps package 1.0.1 with
+  `engines.dsh` `>=0.2.2-rc.5` and the old dotted client lookup for Linux web
+  on DSH 0.3.0-rc.4/rc.5.
 
 Malware review:
 - Check the code for malware every time a new version is downloaded from npm,
