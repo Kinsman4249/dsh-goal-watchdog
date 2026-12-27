@@ -2,6 +2,13 @@
 
 ## [Unreleased]
 
+## [1.2.3] - 2026-12-27
+
+### Changed
+
+- Added a `## Pinning for cybersecurity` note to README.md explaining that upstream fork CilaWaller/dsh-goal-watchdog commit bb06b66 (package 1.0.1) is pinned for cybersecurity reasons and the automated tooling chain checks downloaded upstream code.
+- Genericized README install directions with direct GitHub and local-clone options using `<profile>` and `<path-to-repo>` placeholders.
+
 ## [1.2.2] - 2026-12-27
 
 ### Changed
