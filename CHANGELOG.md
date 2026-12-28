@@ -2,6 +2,13 @@
 
 ## [Unreleased]
 
+## [1.2.4] - 2026-12-27
+
+### Changed
+
+- Updated README.md compatibility and verification claims to personal testing only: DSH 0.4.0-rc.1 macOS desktop and 0.3.0-rc.5 Linux web; removed the unverified rc.4 claim from the table.
+- Updated LICENSE copyright holder and package.json author to Kinsman4249/Ethan Antonio while preserving upstream attribution.
+
 ## [1.2.3] - 2026-12-27
 
 ### Changed
