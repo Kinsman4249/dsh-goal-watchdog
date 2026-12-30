@@ -26,6 +26,7 @@ Tested DeepSeek Harness versions and the release/branch to use for each:
 
 | DSH version | Release/branch to use | Verification notes |
 |---|---|---|
+| `0.4.0-rc.2` | `master` (package `1.0.1`) | macOS desktop 2026-12-29: 17 tests pass; Settings `dsh-goal-watchdog` section occupant active; row active |
 | `0.4.0-rc.1` | `master`, release `v1.2.5` (package `1.0.1`) | macOS desktop: 17 tests pass; active on desktop profile |
 | `0.3.0-rc.5` | `linux-0.3` branch, package `1.0.1` (commit `77630dd`, for DSH 0.3 line) | Linux web: 17 tests pass; live `goalWatchdog/list` and `setProtected` verified; old dot lookup |
 
