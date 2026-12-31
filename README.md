@@ -18,7 +18,7 @@ For a protected live Agent, an `agent/status` idle transition schedules one fres
 
 ## Pinning for cybersecurity
 
-This repo pins upstream fork [CilaWaller/dsh-goal-watchdog](https://github.com/CilaWaller/dsh-goal-watchdog) at commit `bb06b66` (package version `1.0.1`) for cybersecurity reasons. The automated tooling chain checks downloaded upstream code to prevent upstream attacks, and the local repo keeps the reviewed upstream version fixed. Local fork changes on top of the pinned upstream are listed under Changes in this fork.
+This repo pins upstream fork [CilaWaller/dsh-goal-watchdog](https://github.com/CilaWaller/dsh-goal-watchdog) at commit `bb06b66` (upstream package version `1.0.1`) for cybersecurity reasons. The automated tooling chain checks downloaded upstream code to prevent upstream attacks, and the local repo keeps the reviewed upstream version fixed. Local fork changes on top of the pinned upstream are listed under Changes in this fork.
 
 ## DSH compatibility
 
@@ -26,7 +26,7 @@ Tested DeepSeek Harness versions and the release/branch to use for each:
 
 | DSH version | Release/branch to use | Verification notes |
 |---|---|---|
-| `0.4.0-rc.2` | `master` (package `1.0.1`) | macOS desktop 2026-12-29: 17 tests pass; Settings `dsh-goal-watchdog` section occupant active; row active |
+| `0.4.0-rc.2` | `master`, release `v1.2.7` (package `1.2.7`) | macOS desktop 2026-12-29: 17 tests pass; Settings `dsh-goal-watchdog` section occupant active; row active |
 | `0.4.0-rc.1` | `master`, release `v1.2.5` (package `1.0.1`) | macOS desktop: 17 tests pass; active on desktop profile |
 | `0.3.0-rc.5` | `linux-0.3` branch, package `1.0.1` (commit `77630dd`, for DSH 0.3 line) | Linux web: 17 tests pass; live `goalWatchdog/list` and `setProtected` verified; old dot lookup |
 
@@ -67,7 +67,7 @@ The tests cover stopped-Goal resume, completion/armed/budget exclusions, paused 
 
 ## Local fork
 
-This repo is the Kinsman4249 fork of `CilaWaller/dsh-goal-watchdog`. `origin` is the fork and `upstream` is the base repo. The fork is pinned at upstream commit `bb06b66`, package version 1.0.1. Local changes: the client remote lookup uses `remote:goalWatchdog` for DSH 0.4's colon syntax, and `engines.dsh` is narrowed to `^0.4.0-rc.1`.
+This repo is the Kinsman4249 fork of `CilaWaller/dsh-goal-watchdog`. `origin` is the fork and `upstream` is the base repo. The fork is pinned at upstream commit `bb06b66`, upstream package version 1.0.1. Local changes: the client remote lookup uses `remote:goalWatchdog` for DSH 0.4's colon syntax, and `engines.dsh` is narrowed to `^0.4.0-rc.1`.
 
 The fork package name is `@Kinsman4249/dsh-goal-watchdog`; the upstream package name is `dsh-goal-watchdog`.
 
